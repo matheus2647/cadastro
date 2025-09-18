@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Projeto Infância Conectada</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login-cadastro.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-box">
+            <!-- Logotipo -->
+            <div class="logo-container">
+                <div class="logo">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%236C63FF'/%3E%3Ctext x='50' y='60' text-anchor='middle' fill='white' font-family='Inter' font-size='32' font-weight='700'%3EIC%3C/text%3E%3C/svg%3E" alt="Projeto Infância Conectada" class="logo-img">
+                </div>
+                <h1 class="logo-text">Projeto Infância Conectada</h1>
+                <p class="logo-subtitle">Portal Institucional</p>
+            </div>
+
+            <!-- Formulário de Login -->
+            <form class="login-form" id="loginForm">
+                <div class="form-header">
+                    <h2>Fazer Login</h2>
+                    <p>Entre com suas credenciais institucionais</p>
+                </div>
+
+                <!-- Campo de Login -->
+                <div class="form-group">
+                    <label for="login">Login</label>
+                    <input 
+                        type="text" 
+                        id="login" 
+                        name="login" 
+                        class="form-control" 
+                        placeholder="Digite seu login"
+                        required
+                        autocomplete="username"
+                    >
+                </div>
+
+                <!-- Campo de Senha -->
+                <div class="form-group">
+                    <label for="senha">Senha</label>
+                    <div class="password-container">
+                        <input 
+                            type="password" 
+                            id="senha" 
+                            name="senha" 
+                            class="form-control" 
+                            placeholder="Digite sua senha"
+                            required
+                            autocomplete="current-password"
+                        >
+                        <button type="button" class="toggle-password" id="togglePassword">
+                            <span class="eye-icon">👁️</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Mensagem de Erro -->
+                <div class="error-message" id="errorMessage" style="display: none;"></div>
+
+                <!-- Mensagem de Sucesso -->
+                <div class="success-message" id="successMessage" style="display: none;"></div>
+
+                <!-- Botão de Login -->
+                <button type="submit" class="btn-login" id="loginButton">
+                    <span class="btn-text">Entrar</span>
+                    <span class="btn-spinner" style="display: none;">
+                        <svg class="spinner" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-dasharray="32" stroke-dashoffset="32">
+                                <animate attributeName="stroke-dasharray" dur="2s" values="0 32;16 16;0 32;0 32" repeatCount="indefinite"/>
+                                <animate attributeName="stroke-dashoffset" dur="2s" values="0;-16;-32;-32" repeatCount="indefinite"/>
+                            </circle>
+                        </svg>
+                    </span>
+                </button>
+
+                <!-- Links Auxiliares -->
+                <div class="form-links">
+                    <a href="#" class="link">Esqueceu a senha?</a>
+                    <a href="#" class="link">Cadastrar instituição</a>
+                </div>
+            </form>
+
+            <!-- Informações de Acesso -->
+            <div class="access-info">
+                <div class="info-header">
+                    <h3>Acesso de Demonstração</h3>
+                </div>
+                <div class="demo-credentials">
+                    <div class="credential-item">
+                        <strong>Login:</strong> <code>admin</code>
+                    </div>
+                    <div class="credential-item">
+                        <strong>Senha:</strong> <code>1234</code>
+                    </div>
+                </div>
+                <p class="info-note">
+                    Use as credenciais acima para testar o sistema
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="login-cadastro.js"></script>
+    <script src="login-validacao-cadastro.js"></script>
+</body>
+</html>

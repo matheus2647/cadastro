@@ -1,0 +1,210 @@
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Instituição - Projeto Infância Conectada</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="inst-cadastro.css">
+</head>
+<body>
+    <div class="container">
+        <div class="register-container">
+            <!-- Seção Visual -->
+            <div class="register-visual glassmorphism">
+                <div class="logo-container">
+                    <div class="logo">IC</div>
+                </div>
+                <div class="welcome-text">
+                    <h1>Cadastre sua Instituição</h1>
+                    <p>Junte-se à nossa rede de transformação social. Cadastre sua instituição e comece a fazer a diferença na vida de crianças e jovens através da educação e tecnologia.</p>
+                </div>
+            </div>
+
+            <!-- Formulário de Cadastro -->
+            <div class="register-form-container">
+                <div class="register-header">
+                    <h2>Criar Conta Institucional</h2>
+                    <p>Preencha os dados da sua instituição</p>
+                </div>
+
+                <form class="register-form" id="registerForm">
+                    <!-- Dados da Instituição -->
+                    <div class="form-section">
+                        <h3>Dados da Instituição</h3>
+                        
+                        <div class="form-group">
+                            <label for="nome_da_instituicao">Nome da Instituição *</label>
+                            <input 
+                                type="text" 
+                                id="nome_da_instituicao" 
+                                name="nome_da_instituicao" 
+                                class="form-control" 
+                                placeholder="Digite o nome completo da instituição"
+                                required
+                            >
+                            <div class="error-message" id="nome_da_instituicaoError"></div>
+                        </div>
+                    </div>
+
+                    <!-- Endereço -->
+                    <div class="form-section">
+                        <h3>Endereço</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group col-8">
+                                <label for="rua">Rua/Avenida *</label>
+                                <input 
+                                    type="text" 
+                                    id="rua" 
+                                    name="rua" 
+                                    class="form-control" 
+                                    placeholder="Digite o nome da rua"
+                                    required
+                                >
+                                <div class="error-message" id="ruaError"></div>
+                            </div>
+                            <div class="form-group col-4">
+                                <label for="numero">Número *</label>
+                                <input 
+                                    type="text" 
+                                    id="numero" 
+                                    name="numero" 
+                                    class="form-control" 
+                                    placeholder="123"
+                                    required
+                                    inputmode="numeric"
+                                >
+                                <div class="error-message" id="numeroError"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group col-6">
+                                <label for="bairro">Bairro *</label>
+                                <input 
+                                    type="text" 
+                                    id="bairro" 
+                                    name="bairro" 
+                                    class="form-control" 
+                                    placeholder="Digite o bairro"
+                                    required
+                                >
+                                <div class="error-message" id="bairroError"></div>
+                            </div>
+                            <div class="form-group col-6">
+                                <label for="cidade">Cidade *</label>
+                                <input 
+                                    type="text" 
+                                    id="cidade" 
+                                    name="cidade" 
+                                    class="form-control" 
+                                    placeholder="Digite a cidade"
+                                    required
+                                >
+                                <div class="error-message" id="cidadeError"></div>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group col-6">
+                                <label for="estado">Estado *</label>
+                                <input 
+                                    type="text" 
+                                    id="estado" 
+                                    name="estado" 
+                                    class="form-control" 
+                                    placeholder="Digite o estado"
+                                    required
+                                >
+                                <div class="error-message" id="estadoError"></div>
+                            </div>
+                            <div class="form-group col-6">
+                                <label for="pais">País *</label>
+                                <input 
+                                    type="text" 
+                                    id="pais" 
+                                    name="pais" 
+                                    class="form-control" 
+                                    placeholder="Digite o país"
+                                    value="Brasil"
+                                    required
+                                >
+                                <div class="error-message" id="paisError"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contato e Responsável -->
+                    <div class="form-section">
+                        <h3>Contato e Responsável</h3>
+                        
+                        <div class="form-group">
+                            <label for="telefone">Telefone *</label>
+                            <input 
+                                type="tel" 
+                                id="telefone" 
+                                name="telefone" 
+                                class="form-control" 
+                                placeholder="(11) 99999-9999"
+                                required
+                            >
+                            <div class="error-message" id="telefoneError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="responsavel">Nome do Responsável *</label>
+                            <input 
+                                type="text" 
+                                id="responsavel" 
+                                name="responsavel" 
+                                class="form-control" 
+                                placeholder="Digite o nome do responsável pela instituição"
+                                required
+                            >
+                            <div class="error-message" id="responsavelError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="senha">Senha *</label>
+                            <input 
+                                type="password" 
+                                id="senha" 
+                                name="senha" 
+                                class="form-control" 
+                                placeholder="Digite uma senha segura (mín. 8 caracteres)"
+                                required
+                            >
+                            <div class="password-strength" id="passwordStrength"></div>
+                            <div class="error-message" id="senhaError"></div>
+                        </div>
+                    </div>
+
+                    <!-- Termos e Condições -->
+                    <div class="form-options">
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">
+                                Aceito os <a href="#" class="link">Termos de Uso</a> e 
+                                <a href="#" class="link">Política de Privacidade</a> *
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Botão de Cadastro -->
+                    <div class="register-actions">
+                        <button type="submit" class="btn btn-primary" id="registerBtn">
+                            Cadastrar Instituição
+                        </button>
+                    </div>
+                </form>
+
+                <div class="login-link">
+                    Já tem uma conta? <a href="#">Fazer login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="inst-cadastro.js"></script>
+</body>
+</html>
